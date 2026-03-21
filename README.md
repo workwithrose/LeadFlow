@@ -1,11 +1,11 @@
-# LeadFlow OS
+# LeadFlow OS (Frontend Demo)
 
-A clean, minimal internal operations system for a marketing agency, built with React, Tailwind CSS, Node.js, and SQLite.
+A clean, minimal internal operations system for a marketing agency, built with React and Tailwind CSS. This version is a standalone frontend demo using mock data, ready for GitHub Pages.
 
 ## Core Features
 - **Dashboard**: Command center with KPI cards, issues panel, and pipeline summary.
 - **Campaigns**: Track and manage Meta ads and other campaigns.
-- **Production Pipeline**: Kanban-style view for video/content production.
+- **Production Pipeline**: Kanban-style view for video/content production with drag-and-drop.
 - **Tasks**: Smart task management highlighting overdue, stale, and blocked items.
 - **My Work**: A focused view answering "What do I need to do next?".
 - **Automations**: Track Zapier/Make/GHL automations status.
@@ -17,26 +17,22 @@ A clean, minimal internal operations system for a marketing agency, built with R
 - Node.js (v18+)
 - npm
 
-### 1. Backend Setup
-The backend runs on port 5001.
+### Setup
+
+Install dependencies and start the Vite dev server:
 
 ```bash
-cd backend
-npm install
-npm start
-```
-
-### 2. Frontend Setup
-The frontend is a React app using Vite.
-
-```bash
-cd frontend
 npm install
 npm run dev
 ```
 
 The app will be available at `http://localhost:5173`.
 
-### 3. Usage
-Data is stored in `backend/leadflow.db`.
-The app focuses on an "Archive" system over deletion to keep history intact while maintaining a clean active view.
+### Deploying to GitHub Pages
+
+1. Ensure the `base` in `vite.config.js` matches your repository name (currently `/LeadFlow/`).
+2. Run the deploy script:
+
+```bash
+npm run deploy
+```

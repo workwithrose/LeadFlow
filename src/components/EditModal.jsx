@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 
 export default function EditModal({ isOpen, onClose, onSave, item, schema }) {
   const [formData, setFormData] = useState({});
+  const [newNote, setNewNote] = useState('');
 
   useEffect(() => {
     if (item) {
@@ -14,6 +15,7 @@ export default function EditModal({ isOpen, onClose, onSave, item, schema }) {
       });
       setFormData(defaults);
     }
+    setNewNote('');
   }, [item, schema]);
 
   if (!isOpen) return null;
@@ -26,8 +28,6 @@ export default function EditModal({ isOpen, onClose, onSave, item, schema }) {
     e.preventDefault();
     onSave(formData);
   };
-
-  const [newNote, setNewNote] = useState('');
 
   const parseNotes = (notesStr) => {
       try {
